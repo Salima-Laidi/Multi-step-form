@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  
+  <title>Frontend Mentor | Multi-step form</title>
+  <link rel="stylesheet" href="style.css">
+
+  
+</head>
+<body>
+  <div class="container">
+
+    <div class="side-bar">
+      <div class="step one">
+        <span class="first">1</span>
+        <div class="title">
+          <p class="step-text">STEP 1</p>
+          <p class="step-title">YOUR INFO</p>
+        </div>
+      </div>
+      <div class="step two">
+        <span>2</span>
+        <div class="title">
+          <p class="step-text">STEP 2</p>
+          <p class="step-title">SELECT PLAN</p>
+        </div>
+      </div>
+      <div class="step three">
+        <span>3</span>
+        <div class="title">
+          <p class="step-text">STEP 3</p>
+          <p class="step-title">ADD-ONS</p>
+        </div>
+      </div>
+      <div class="step four">
+        <span>4</span>
+        <div class="title">
+          <p class="step-text">STEP 4</p>
+          <p class="step-title">SUMMARY</p>
+        </div>
+      </div>
+    </div>
+    
+    <form action="">
+      <div class="column step-one">
+        <h1>Personal info</h1>
+        <p class="text">Please provide your name, email address, and phone number.</p>
+        <div class="labels">
+          <label for="name">Name</label>
+          <label class="error error-one"> This field is required</label>
+        </div>
+        <input type="text" placeholder="e.g. Stephen King" id="name">
+
+        <div class="labels">
+          <label for="email">Email Address</label>
+          <label class="error error-one"> This field is required</label>
+          <label class="error error-two"> Please enter a valid email address</label>
+        </div>
+        <input type="email" placeholder="e.g. stephenking@lorem.com" id="email">
+
+        <div class="labels">
+          <label for="number">Phone Number</label>
+          <label class="error error-one"> This field is required</label>
+          <label class="error error-two"> Please enter a valid phone number</label>
+        </div>
+        <input type="tel" placeholder="e.g. +1234 567 890" id="number">
+        
+        <div class="buttons">
+          <button class="next">Next Step</button>
+        </div>
+      </div>
+
+      <div class="column step-two" id="second-step">
+        <h1>Select your plan</h1>
+        <p class="text">You have the option of monthly or yearly biling.</p>
+
+        <div class="options">
+          
+          <!-- i used radio to allow the user to chose one option as it`s supposed in the design, and to do that we need to give the same name to all radio buttons in the group -->
+          <input type="radio" id="arcade" name="select">
+          <label class="option" for="arcade">
+            <img src="icon-arcade.svg" alt="Arcade">
+            <div>
+              <p class="name">Arcade </p>
+              <span>$9/mo</span>
+              <p class="special">2 months free</p>
+              <label class="error error-three"> Please select a plan</label>
+            </div>
+          </label>
+          
+          <input type="radio" id="advanced" name="select">
+          <label class="option" for="advanced">
+            <img src="icon-advanced.svg" alt="Advanced">
+            <div>
+              <p class="name">Advanced </p> 
+              <span>$12/mo</span>
+              <p class="special">2 months free</p>
+              <label class="error error-three"> Please select a plan</label>
+            </div>
+          </label>
+          
+          <input type="radio" id="pro" name="select">
+          <label class="option" for="pro">
+            <img src="icon-pro.svg" alt="Pro">
+            <div>
+              <p class="name">Pro </p>
+              <span>$15/mo</span>
+              <p class="special">2 months free</p>
+              <label class="error error-three"> Please select a plan</label>
+            </div>
+          </label>
+        </div>
+        <div class="billing">
+          <p>Monthly</p>
+          <label class="switch" for="check">
+            <input type="checkbox" id="check">
+            <span class="slider round"></span>
+          </label>
+          <p class="year">Yearly</p>
+        </div>
+        <div class="buttons">
+          <button class="back">Go Back</button>
+          <button class="next">Next Step</button>
+        </div>
+      </div>
+      
+      <div class="column step-three">
+        <h1>Pick add-ons</h1>
+        <p class="text">Add-ons help enhace your gaming experience.</p>
+
+        <input type="checkbox" id="service">
+        <label for="service" class="add">
+          <div class="box"><img src="icon-checkmark.svg" alt=""></div>
+          <div class="content">
+            <p class="titre">Online service</p>
+            <span>Access to multiplayer games</span>
+          </div>
+          <p class="price">+$1/mo</p>
+        </label>
+        
+        <input type="checkbox" id="storage">
+        <label for="storage" class="add">
+          <div class="box"><img src="icon-checkmark.svg" alt=""></div>
+          <div class="content">
+            <p class = "titre">Larger storage</p>
+            <span>Extra 1TB of cloud save</span>
+          </div>
+          <p class="price">+$2/mo</p>
+        </label>
+
+        <input type="checkbox" id="profile">
+        <label for="profile" class="add">
+          <div class="box"><img src="icon-checkmark.svg" alt=""></div>
+          <div class="content">
+            <p class="titre">Customizable profile</p>
+            <span>Custom theme on your profile</span>
+          </div>
+          <p class="price">+$2/mo</p>
+        </label>
+
+        <div class="buttons">
+          <button class="back">Go Back</button>
+          <button class="next">Next Step</button>
+        </div>
+      </div>
+
+
+      <div class="column step-four">
+        <h1>Finishing up</h1>
+        <p class="text">Double-check everything looks OK before confirming.</p>
+
+        <div class="mini-container">
+          <!-- <div class="chosen-option">
+            <div class="choosed">
+              <p>Arcade (Monthly)</p>
+              <a href="#second-step">Change</a>
+            </div>
+            <span>$9/mo</span>
+          </div>
+          <hr>
+          <div class="chosen-add">
+            <p>Online service</p>
+            <p class="cost">+$1/mo</p>
+          </div>
+          <div class="chosen-add">
+            <p>Larger storage</p>
+            <p class="cost">+$2/mo</p>
+          </div> -->
+        </div>
+
+        <div class="total">
+          <!-- <p>Total (per month)</p>
+          <span>+$12/mo</span> -->
+        </div>
+        <div class="buttons">
+          <button class="back">Go Back</button>
+          <button class="confirm">Confirm</button>
+        </div>
+        
+      </div>
+
+      <div class="column step-five">
+        <img src="icon-thank-you.svg" alt="">
+        <h1>Thank you!</h1>
+        <p class="text">Thanks for confirming your subscription! We hope you have fun 
+          using our platform. If you ever need support, please feel free 
+          to email us at support@loremgaming.com.</p>
+
+      </div>
+    </form>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
